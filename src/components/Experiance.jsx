@@ -1,9 +1,9 @@
 import React from "react";
 import html from "../../public/html.png";
 import css from "../../public/css.jpg";
-import java from "../../public/java.png";
+import react from "../../public/reactjs.png";
 import javascript from "../../public/javascript.png";
-import oracle from "../../public/oracle.png";
+import python from "../../public/python.webp";
 import spring from "../../public/spring.png";
 import springBoot from "../../public/springBoot.jpg";
 function Experiance() {
@@ -11,7 +11,7 @@ function Experiance() {
     {
       id: 1,
       logo: html,
-      name: "MongoDB",
+      name: "HTML",
     },
     {
       id: 2,
@@ -20,29 +20,20 @@ function Experiance() {
     },
     {
       id: 3,
-      logo: java,
-      name: "Java",
-    },
-    {
-      id: 4,
       logo: javascript,
       name: "JavaScript",
     },
     {
+      id: 4,
+      logo: react,
+      name: "React",
+    },
+    {
       id: 5,
-      logo: oracle,
-      name: "Oracle",
+      logo: python,
+      name: "python",
     },
-    {
-      id: 6,
-      logo: spring,
-      name: "Spring",
-    },
-    {
-      id: 7,
-      logo: springBoot,
-      name: "Spring Boot",
-    },
+  
   ];
   return (
     <div
@@ -50,9 +41,9 @@ function Experiance() {
       className="max-w-screen-2xl container mx-auto px-4 md:px-20 my-16"
     >
       <div>
-        <h1 className="text-3xl font-bold mb-5">Experiance</h1>
+        <h1 className="text-3xl font-bold mb-5">  Skills</h1>
         <p className="  ">
-          I've more than 2 years of experiance in below technologies.
+          I have hands-on experience with the following technologies through projects and coursework:
         </p>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-7 my-3">
           {cardItem.map(({ id, logo, name }) => (

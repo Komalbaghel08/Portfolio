@@ -9,63 +9,53 @@ function About() {
       <div>
         <h1 className="text-3xl font-bold mb-5">About</h1>
         <p>
-          Hello, I'm Akhil, a passionate Web developer with a keen eye for MERN
-          Stack . With a background in IT, I strive to create impactful and
-          visually stunning Software solutions that leave a lasting impression.
+          Hello, I'm Komal, a passionate Python Full Stack Developer with a
+          strong foundation in Computer Science. Skilled in Django, React, and
+          modern web technologies, I aim to craft impactful and user-friendly
+          web solutions. With a curiosity for learning and a drive to innovate,
+          I strive to create projects that leave a lasting impression.
         </p>
         <br />
         <h1 className="text-green-600 font-semibold text-xl">
           Education & Training
         </h1>
         <span>
-          [Degree/Certification], [Institution], [Year] [Degree/Certification],
-          [Institution], [Year] [Relevant Course], [Platform/Institution],
-          [Year]
+          B.Tech in Computer Science & Engineering, Radharaman Institute of
+          Technology & Science (RGPV), 2026 | Python Full Stack Development,
+          Cybrom Technology, 2025
         </span>
+
         <br />
         <br />
         <h1 className="text-green-600 font-semibold text-xl">
           Skills & Expertise
         </h1>
-        <span>
-          Proficient in [Programming Languages] Experienced with [Software
-          Tools/Technologies] Strong grasp of [Design Principles/Concepts]
-          Excellent problem-solving skills Effective communicator and
-          collaborator
-        </span>
+       <span>
+  Proficient in Python, JavaScript, HTML, CSS  
+  Experienced with Django, React, Tailwind CSS, Git/GitHub  
+  Excellent problem-solving skills with a focus on clean code  
+  Effective communicator and team collaborator  
+</span>
         <br />
         <br />
-        <h1 className="text-green-600 font-semibold text-xl">
-          Professional Experience
-        </h1>
-        <span>
-          [Job Title], [Company/Organization], [Dates] [Brief description of
-          responsibilities and achievements] [Job Title],
-          [Company/Organization], [Dates] [Brief description of responsibilities
-          and achievements] [Freelance/Contract Work], [Client/Organization],
-          [Dates] [Brief description of projects and contributions]
-        </span>
+      
+        <br />
+<h1 className="text-green-600 font-semibold text-xl">
+  Achievements & Awards
+</h1>
+<span>
+  5-day C++ Workshop, Cybrom Technology, 2025
+</span>
+
         <br />
         <br />
-        <h1 className="text-green-600 font-semibold text-xl">
-          Achievements & Awards
-        </h1>
-        <span>
-          [Award/Recognition], [Organization/Institution], [Year] [Achievement],
-          [Organization/Platform], [Year]
-        </span>
-        <br />
-        <br />
-        <h1 className="text-green-600 font-semibold text-xl">
-          Mission Statement
-        </h1>
-        <p>
-          My mission is to leverage my skills and creativity to deliver
-          innovative [Your Field] solutions that exceed client expectations and
-          contribute positively to the digital landscape. I am committed to
-          continuous learning and growth, always seeking new challenges and
-          opportunities to expand my horizons.
-        </p>
+<h1 className="text-green-600 font-semibold text-xl">
+  Mission Statement
+</h1>
+<p>
+  My mission is to leverage my skills in Python and Full Stack Web Development to deliver innovative and user-friendly web solutions that exceed expectations and make a positive impact in the digital world. I am committed to continuous learning, embracing new technologies, and tackling challenges that help me grow as a developer.
+</p>
+
       </div>
     </div>
   );
